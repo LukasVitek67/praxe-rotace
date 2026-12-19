@@ -11,7 +11,6 @@ Aplikace zobrazuje aktuální stav kam kam skupiny 1, 2, 3 chodí na praxi u uč
 - **Zobrazení aktuálního stavu**: Kdo kam jde tento týden
 - **Přehled**: Ukazuje plán na několik týdnů dopředu
 - **Administrace**: Umožňuje nastavit kruh rotace (východisko, směr)
-- **Heslo**: `3637`
 
 ## Spuštění
 
