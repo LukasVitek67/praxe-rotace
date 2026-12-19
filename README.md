@@ -2,6 +2,8 @@
 
 Výuková aplikace pro sledování rotace skupin na praxi.
 
+https://lukasvitek67.github.io/praxe-rotace/
+
 ## Popis
 
 Aplikace zobrazuje aktuální stav kam kam skupiny 1, 2, 3 chodí na praxi u učitelů Borisjuk, Krčmařík a Socha. Rotace se každý týden posouvá automaticky kruhem.
